@@ -1,0 +1,27 @@
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Private Incepta AI data
+.incepta_state/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing and tooling cache
+.pytest_cache/
+.ruff_cache/
+
+# Local editor settings
+.vscode/
+.idea/
